@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Padel Matching</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="icon" type="image/x-icon" href="./img/icon.png" />
+  </head>
+  <body>
+    <nav>
+      <img src="./img/logo-horizontal.png" alt="Padel racket logo" id="logo" />
+    </nav>
+    <div class="tab">
+      <button class="tablinks" onclick="openTab(event, 'paamelding')" id="defaultOpen">
+        Påmelding
+      </button>
+      <button class="tablinks" onclick="openTab(event, 'info')">
+        Informasjon
+      </button>
+    </div>
+    <main>
+      <div id="paamelding" class="tabcontent">
+        <h1>Legg inn når du kan spille</h1>
+        <form
+          action="https://formsubmit.co/bfa53214c74426c1c2f1d949a66c5ebb"
+          method="POST"
+        >
+          <input
+            type="hidden"
+            name="_next"
+            value="https://padel-matching-ddb11.firebaseapp.com/submitted.html"
+          />
+          <input type="hidden" name="_captcha" value="false" />
+          <label for="name">Fornavn:</label>
+          <input type="text" id="name" name="name" required />
+
+          <label for="date" name="">Dato:</label>
+          <input type="date" id="date" name="date" required />
+
+          <p class="velg-tidsrom">Velg tidsrom</p>
+          <label for="time">Fra</label>
+          <input type="time" id="time-start" name="time-start" required />
+
+          <label for="time">Til</label>
+          <input type="time" id="time-end" name="time-end" required />
+
+          <label for="message">Notat</label>
+          <textarea id="message" name="message"></textarea>
+          <button type="submit">Send inn tidspunkt</button>
+        </form>
+        <p>
+          For å legge inn flere datoer, send inn nytt skjema.
+          <span class="patience"
+            >Siden jeg bruker en gratisløsning for skjemaet, så kan det ta litt
+            tid før skjemaet blir sendt.
+            <span class="underline">Vær tålmodig.</span></span
+          >
+        </p>
+      </div>
+
+      <div id="info" class="tabcontent">
+        <p>
+          Skjemaet blir sendt til meg på e-post, deretter fører jeg opp i
+          <a
+            href="https://docs.google.com/spreadsheets/d/1xPUL1TCHZ1C0mqsJKx0AfNIoQCEfh0ol4V7x9zu3WOQ/edit?usp=sharing"
+            target="_blank"
+            >Google Sheets</a
+          >. Får se om det er mulig på sikt å få en slags integrasjon med Google
+          Calendar en dag, hvis jeg gidder.
+        </p>
+        <div class="line"></div>
+        <h3>
+          NB! Når jeg ser at jeg har fått inn 4 påmeldte (inkl meg) i samme
+          tidsrom, så booker jeg bane dersom det er ledig på Feel24. Jeg sender
+          melding i chatten om hvem som er med etter at jeg har booket bane. Vær
+          helt sikker på at du er ledig når du setter deg opp. Første mann til
+          mølla!
+        </h3>
+        <h3>Hvis du har sendt feil, send meg en melding, så kan jeg fikse.</h3>
+      </div>
+    </main>
+    <footer>
+      <p>Laget av Cecilie Hansen</p>
+      <a href="https://github.com/Zelize1" target="_blank"
+        ><img src="./img/github-icon.png" alt="Github Logo" class="github"
+      /></a>
+    </footer>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
